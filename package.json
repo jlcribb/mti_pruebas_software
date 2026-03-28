@@ -1,0 +1,19 @@
+{
+  "name": "genetic-assistant-qa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright QA suite for Genetic Assistant",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:ui": "npx playwright test --ui",
+    "test:debug": "npx playwright test --debug",
+    "test:headed": "npx playwright test --headed",
+    "test:chromium": "npx playwright test --project=chromium",
+    "report": "npx playwright show-report"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0"
+  }
+}

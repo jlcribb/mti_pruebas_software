@@ -1,0 +1,59 @@
+name: Playwright Tests & Report
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch: # Permite ejecutar manualmente
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v3
+    
+    - uses: actions/setup-node@v3
+      with:
+        node-version: '18'
+    
+    - name: Install dependencies
+      run: npm ci
+    
+    - name: Install Playwright browsers
+      run: npx playwright install --with-deps chromium
+    
+    - name: Run Playwright tests
+      run: npx playwright test
+      continue-on-error: true
+    
+    - name: Upload Playwright Report
+      uses: actions/upload-artifact@v3
+      if: always()
+      with:
+        name: playwright-report
+        path: playwright-report/
+    
+    - name: Deploy to GitHub Pages
+      if: always()
+      uses: peaceiris/actions-gh-pages@v3
+      with:
+        github_token: ${{ secrets.GITHUB_TOKEN }}
+        publish_dir: ./playwright-report
+        destination_dir: ./reports/${{ github.run_number }}
+    
+    - name: Generate Report Index
+      if: always()
+      run: |
+        echo "# Playwright Test Reports" > reports/README.md
+        echo "" >> reports/README.md
+        echo "## Latest Report" >> reports/README.md
+        echo "[View Report](./reports/${{ github.run_number }}/index.html)" >> reports/README.md
+        echo "" >> reports/README.md
+        echo "## All Reports" >> reports/README.md
+        for dir in reports/*/; do
+          if [ -d "$dir" ] && [ "$(basename "$dir")" != "README.md" ]; then
+            echo "- [Report $(basename "$dir")](./$dir/index.html)" >> reports/README.md
+          fi
+        done

@@ -1,0 +1,168 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - button [ref=e4] [cursor=pointer]:
+      - img [ref=e5]
+    - generic [ref=e7]:
+      - generic [ref=e8]: "Idioma:"
+      - button "ES" [ref=e9] [cursor=pointer]
+      - button "EN" [ref=e10] [cursor=pointer]
+  - generic [ref=e11]:
+    - complementary [ref=e12]:
+      - generic [ref=e13]:
+        - generic [ref=e14]:
+          - img [ref=e15]
+          - heading "Asistente Genético" [level=1] [ref=e19]
+        - navigation [ref=e20]:
+          - heading "🧠 Asistencia y Soporte Inteligente" [level=3] [ref=e21]
+          - button "Asistente Virtual de Genética" [ref=e22] [cursor=pointer]:
+            - generic [ref=e24]: Asistente Virtual de Genética
+          - button "Simulador de Consejería Genética" [ref=e25] [cursor=pointer]:
+            - generic [ref=e27]: Simulador de Consejería Genética
+          - button "Apoyo en Reuniones" [ref=e28] [cursor=pointer]:
+            - generic [ref=e30]: Apoyo en Reuniones
+          - separator [ref=e31]
+          - heading "🧪 Herramientas de Evaluación y Análisis" [level=3] [ref=e32]
+          - button "Evaluador Preliminar" [ref=e33] [cursor=pointer]:
+            - generic [ref=e35]: Evaluador Preliminar
+          - button "Intérprete de Reportes Genéticos" [ref=e36] [cursor=pointer]:
+            - generic [ref=e38]: Intérprete de Reportes Genéticos
+          - button "Generador de Informes" [ref=e39] [cursor=pointer]:
+            - generic [ref=e41]: Generador de Informes
+          - separator [ref=e42]
+          - heading "🧬 Consulta de Información Biomolecular" [level=3] [ref=e43]
+          - button "Genes" [ref=e44] [cursor=pointer]:
+            - generic [ref=e46]: Genes
+          - button "Proteínas" [ref=e47] [cursor=pointer]:
+            - generic [ref=e49]: Proteínas
+          - button "Vías de señalización" [ref=e50] [cursor=pointer]:
+            - generic [ref=e52]: Vías de señalización
+          - separator [ref=e53]
+          - heading "📚 Materiales Educativos y Referenciales" [level=3] [ref=e54]
+          - button "Patologías Genéticas" [ref=e55] [cursor=pointer]:
+            - generic [ref=e57]: Patologías Genéticas
+          - button "Epigenética" [ref=e58] [cursor=pointer]:
+            - generic [ref=e60]: Epigenética
+          - button "Glosario Genético Interactivo" [ref=e61] [cursor=pointer]:
+            - generic [ref=e63]: Glosario Genético Interactivo
+      - generic [ref=e64]:
+        - heading "Theme" [level=3] [ref=e65]
+        - generic [ref=e66]:
+          - button "Light" [ref=e67] [cursor=pointer]
+          - button "Pastel" [ref=e68] [cursor=pointer]
+          - button "Muted" [ref=e69] [cursor=pointer]
+          - button "Corporate" [ref=e70] [cursor=pointer]
+          - button "Dark" [ref=e71] [cursor=pointer]
+          - button "Academic" [ref=e72] [cursor=pointer]
+          - button "Serene" [ref=e73] [cursor=pointer]
+          - button "Fresh" [ref=e74] [cursor=pointer]
+    - main [ref=e75]:
+      - generic [ref=e77]:
+        - generic [ref=e78]:
+          - heading "Asistente Virtual de Genética" [level=2] [ref=e79]
+          - paragraph [ref=e80]: Responda preguntas frecuentes de genética.
+        - generic [ref=e81]:
+          - heading "Entrada de Datos" [level=3] [ref=e82]
+          - generic [ref=e83]:
+            - generic [ref=e84]: Su pregunta
+            - generic [ref=e85]:
+              - textbox "Su pregunta" [active] [ref=e86]:
+                - /placeholder: Escriba aquí su consulta...
+                - text: ¿Qué es la genética?
+              - button [ref=e87] [cursor=pointer]:
+                - img [ref=e88]
+          - button "Generar Resultado" [ref=e92] [cursor=pointer]
+        - generic [ref=e93]:
+          - generic [ref=e94]:
+            - heading "Respuesta del Asistente AI" [level=3] [ref=e95]
+            - generic [ref=e96]:
+              - button "Copiar" [ref=e97] [cursor=pointer]:
+                - img [ref=e98]
+              - button "Imprimir Resultado" [ref=e101] [cursor=pointer]:
+                - img [ref=e102]
+              - button "Exportar como PNG" [ref=e106] [cursor=pointer]:
+                - img [ref=e107]
+              - button "Exportar como JPG" [ref=e111] [cursor=pointer]:
+                - img [ref=e112]
+              - generic [ref=e117]: ¡Copiado!
+          - generic [ref=e118]:
+            - paragraph [ref=e119]: ¡Claro que sí! Con gusto te explicaré qué es la genética.
+            - paragraph [ref=e120]:
+              - text: La
+              - strong [ref=e121]: genética
+              - text: es la rama de la biología que estudia la herencia, la variación de los organismos y cómo se transmiten las características de padres a hijos a través de las generaciones. En otras palabras, se centra en los genes, la información que contienen, cómo se replican, cómo se expresan (es decir, cómo influyen en las características de un organismo) y cómo cambian con el tiempo.
+            - paragraph [ref=e122]: "Para entender mejor, desglosaremos algunos conceptos clave:"
+            - list [ref=e123]:
+              - listitem [ref=e124]:
+                - paragraph [ref=e125]:
+                  - strong [ref=e126]: "Herencia:"
+                  - text: Se refiere a la transmisión de características de padres a hijos. Estas características pueden ser físicas (como el color de ojos o la altura), fisiológicas (como la predisposición a ciertas enfermedades) o incluso comportamentales (en cierta medida).
+              - listitem [ref=e127]:
+                - paragraph [ref=e128]:
+                  - strong [ref=e129]: "Genes:"
+                  - text: Son las unidades básicas de la herencia. Están compuestos por ADN (ácido desoxirribonucleico) y contienen las instrucciones para construir y mantener un organismo. Podemos pensar en los genes como "recetas" para producir proteínas, que son las "herramientas" que realizan la mayoría de las funciones en el cuerpo.
+              - listitem [ref=e130]:
+                - paragraph [ref=e131]:
+                  - strong [ref=e132]: "ADN:"
+                  - text: "Es la molécula que contiene la información genética. Tiene una estructura de doble hélice y está formada por cuatro bases nitrogenadas: adenina (A), timina (T), citosina (C) y guanina (G). El orden de estas bases es lo que codifica la información genética."
+              - listitem [ref=e133]:
+                - paragraph [ref=e134]:
+                  - strong [ref=e135]: "Cromosomas:"
+                  - text: Son estructuras dentro de las células que contienen el ADN. Los humanos tenemos 23 pares de cromosomas, uno de cada par heredado de cada progenitor.
+              - listitem [ref=e136]:
+                - paragraph [ref=e137]:
+                  - strong [ref=e138]: "Variación:"
+                  - text: Se refiere a las diferencias que existen entre los individuos de una misma especie. Esta variación puede ser causada por diferencias en los genes (mutaciones) o por factores ambientales.
+            - paragraph [ref=e139]:
+              - strong [ref=e140]: En resumen, la genética estudia cómo se transmite la información genética de una generación a la siguiente, cómo esta información se expresa para dar lugar a las características de un organismo y cómo esta información puede variar y evolucionar con el tiempo.
+            - paragraph [ref=e141]: "La genética tiene aplicaciones en muchos campos, incluyendo:"
+            - list [ref=e142]:
+              - listitem [ref=e143]:
+                - strong [ref=e144]: "Medicina:"
+                - text: Diagnóstico y tratamiento de enfermedades genéticas, terapia génica, farmacogenómica (adaptación de tratamientos a la genética individual).
+              - listitem [ref=e145]:
+                - strong [ref=e146]: "Agricultura:"
+                - text: Mejora de cultivos y ganado, resistencia a enfermedades y plagas.
+              - listitem [ref=e147]:
+                - strong [ref=e148]: "Biotecnología:"
+                - text: Producción de fármacos, enzimas y otros productos a través de la ingeniería genética.
+              - listitem [ref=e149]:
+                - strong [ref=e150]: "Evolución:"
+                - text: Estudio de la historia evolutiva de las especies y las relaciones entre ellas.
+              - listitem [ref=e151]:
+                - strong [ref=e152]: "Antropología:"
+                - text: Estudio de la historia y la migración de las poblaciones humanas.
+              - listitem [ref=e153]:
+                - strong [ref=e154]: "Criminología:"
+                - text: Identificación de individuos a través del análisis de ADN.
+            - heading "Lecturas Recomendadas" [level=3] [ref=e155]
+            - paragraph [ref=e156]:
+              - strong [ref=e157]: "Artículos de Divulgación:"
+            - list [ref=e158]:
+              - listitem [ref=e159]:
+                - strong [ref=e160]: "¿Qué es la genética? (National Human Genome Research Institute):"
+                - link "https://www.genome.gov/es/genetics-glossary/Genetica" [ref=e161] [cursor=pointer]:
+                  - /url: https://www.genome.gov/es/genetics-glossary/Genetica
+              - listitem [ref=e162]:
+                - strong [ref=e163]: "Genética: ¿qué es y cómo funciona? (Instituto Roche):"
+                - link "https://www.institutoroche.es/recursos/diccionario/genetica/" [ref=e164] [cursor=pointer]:
+                  - /url: https://www.institutoroche.es/recursos/diccionario/genetica/
+              - listitem [ref=e165]:
+                - strong [ref=e166]: "Genética (Wikipedia):"
+                - link "https://es.wikipedia.org/wiki/Gen%C3%A9tica" [ref=e167] [cursor=pointer]:
+                  - /url: https://es.wikipedia.org/wiki/Gen%C3%A9tica
+                - text: (Aunque es Wikipedia, proporciona una buena visión general y enlaces a conceptos más específicos).
+            - paragraph [ref=e168]:
+              - strong [ref=e169]: "Publicaciones Científicas (para una comprensión más profunda, pero requieren conocimientos previos de biología):"
+            - list [ref=e170]:
+              - listitem [ref=e171]:
+                - strong [ref=e172]: "Genetics (Libro de texto de Strickberger):"
+                - text: Aunque es un libro de texto, las primeras secciones sobre los fundamentos de la genética son muy claras y accesibles. Busca una edición reciente.
+              - listitem [ref=e173]:
+                - strong [ref=e174]: "Artículos de revisión en revistas como \"Nature Reviews Genetics\" o \"Trends in Genetics\":"
+                - text: Estos artículos suelen resumir el estado del arte en áreas específicas de la genética. Puedes encontrarlos en bases de datos como PubMed.
+            - paragraph [ref=e175]: Espero que esta explicación te sea útil. ¡No dudes en preguntar si tienes más dudas!
+  - contentinfo [ref=e176]: "@ 2025 jlCribbLibardi - jl.cribb@gmail.com"
+```
